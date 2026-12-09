@@ -19,8 +19,6 @@ const config: KnipConfig = {
 		'@tanstack/router-plugin',
 		// Validation library used by shadcn/ui components (e.g. forms)
 		'zod',
-		// Cloudflare Workers CLI used for deployment
-		'wrangler',
 	],
 
 	rules: {

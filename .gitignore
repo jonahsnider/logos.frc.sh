@@ -25,7 +25,7 @@ pnpm-debug.log*
 # Build outputs
 .nitro
 .tanstack
-.wrangler
+.cloudflare
 .output
 .vinxi
 .turbo

@@ -4,13 +4,15 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "vp build",
-		"dev": "vp dev",
+		"build": "pnpm typecheck && cf build",
+		"deploy": "pnpm typecheck && cf deploy",
+		"dev": "cf dev",
 		"lint": "vp lint",
 		"lint:fix": "vp lint --fix",
 		"prepare": "vp config",
 		"preview": "vp preview",
-		"test": "vp test run"
+		"test": "vp test run",
+		"typecheck": "cf workers types && tsc --noUnusedLocals false --noUnusedParameters false"
 	},
 	"dependencies": {
 		"@base-ui/react": "^1.4.0",
@@ -27,7 +29,6 @@
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"lucide-react": "^1.0.0",
-		"nitro": "latest",
 		"react": "^19.2.0",
 		"react-dom": "^19.2.0",
 		"shadcn": "^4.0.0",
@@ -38,17 +39,18 @@
 		"zod": "^4.3.5"
 	},
 	"devDependencies": {
+		"@cloudflare/vite-plugin": "2.0.1",
 		"@tanstack/devtools-vite": "^0.8.0",
 		"@types/node": "^26.4.1",
 		"@types/react": "^19.2.0",
 		"@types/react-dom": "^19.2.0",
 		"@vitejs/plugin-react": "^6.0.0",
+		"cf": "1.0.0",
 		"knip": "^6.12.1",
 		"sharp": "^0.35.2",
 		"typescript": "^7.0.0",
 		"vite": "npm:@voidzero-dev/vite-plus-core@latest",
-		"vite-plus": "latest",
-		"wrangler": "4.129.0"
+		"vite-plus": "latest"
 	},
 	"overrides": {
 		"vite": "npm:@voidzero-dev/vite-plus-core@latest",
