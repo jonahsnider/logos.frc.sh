@@ -4,8 +4,8 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "pnpm typecheck && cf build",
-		"deploy": "pnpm typecheck && cf deploy",
+		"build": "cf build && pnpm typecheck",
+		"deploy": "pnpm run build && cf deploy --prebuilt",
 		"dev": "cf dev",
 		"lint": "vp lint",
 		"lint:fix": "vp lint --fix",
