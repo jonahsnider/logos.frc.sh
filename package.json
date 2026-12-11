@@ -39,7 +39,7 @@
 		"zod": "^4.3.5"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "2.0.1",
+		"@cloudflare/vite-plugin": "2.0.3",
 		"@tanstack/devtools-vite": "^0.8.0",
 		"@types/node": "^26.4.1",
 		"@types/react": "^19.2.0",
