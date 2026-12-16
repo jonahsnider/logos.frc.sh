@@ -6,4 +6,5 @@
 - Team 1868: https://pub.lucidpress.com/SpaceCookiesBrandGuidelines/#_0
 - Team 2539: https://www.team2539.com/uploads/7/1/9/2/71925807/gear-paw-final-orange_1_orig.png
 - Team 3045: https://www.team3045.org/
+- Team 3538: https://www.facebook.com/team3538
 - Team 9496: https://www.canva.com/design/DAF6ub_j07w/a3L3UTqA2G7JnpMesATKhQ/view#4
