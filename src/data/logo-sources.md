@@ -9,4 +9,5 @@
 - Team 3538: https://www.facebook.com/team3538
 - Team 4089: https://stealthrobotics.org/brand/stealth-lockup.png
 - Team 4522: Provided directly (`4522.jpg`)
+- Team 7457: https://sites.google.com/pphs.purdue.edu/supurdueperrobotics/home
 - Team 9496: https://www.canva.com/design/DAF6ub_j07w/a3L3UTqA2G7JnpMesATKhQ/view#4
